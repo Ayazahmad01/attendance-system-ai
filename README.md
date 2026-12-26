@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="docs/project-cover.svg" alt="Face Attendance System project cover" width="100%">
+</div>
+
 # Face Attendance System
 
 **Academic computer vision prototype | Python, OpenCV and face encodings**
